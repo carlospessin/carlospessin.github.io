@@ -1,69 +1,92 @@
 <!DOCTYPE html>
-<html lang="pt-BR">
-
+<html lang="en">
 <head>
   <meta charset="UTF-8">
-  <meta http-equiv="X-UA-Compatible" content="IE=edge">
-  <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.0.0-beta1/dist/css/bootstrap.min.css" rel="stylesheet"
-    integrity="sha384-giJF6kkoqNQ00vy+HMDP7azOuL0xtbfIcaT9wjKHr8RbDVddVHyTfAAsrekwKmP1" crossorigin="anonymous">
-  <link rel="stylesheet" href="./src/css/styles.css">
-  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/5.15.2/css/all.min.css">
-  <title>Carlos Pessin</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Carlos Pessin — software developer and project manager. Apps, web experiences, and digital products.">
+  <meta name="theme-color" content="#0f172a">
+  <title>Carlos Pessin — Software &amp; Project Management</title>
+  <link rel="stylesheet" href="./src/css/portfolio-v2.css">
+  <script src="./src/js/translations.js" defer></script>
+  <script src="./src/js/i18n.js" defer></script>
+  <script src="./src/js/portfolio-v2.js" defer></script>
 </head>
-
 <body>
-  <div class="container">
-    <section id="profile" class="mt-5">
-      <div class="profile-banner">
-        <img class="profile-banner__image" src="./src/img/banner/p5-banner.png" alt="" width="1584" height="396">
+  <div class="language-switch" role="group" aria-label="Website language">
+    <button type="button" data-language="pt-BR" lang="pt-BR" aria-pressed="false">PT-BR</button>
+    <span aria-hidden="true">/</span>
+    <button type="button" data-language="en" lang="en" aria-pressed="true">EN</button>
+  </div>
+  <span class="language-status sr-only" role="status" aria-live="polite"></span>
+  <a class="skip-link" href="#conteudo">Skip to content</a>
+  <div class="layout">
+    <header class="identity">
+      <div>
+        <h1>pessin<span class="name-dot">.</span></h1>
+        <p class="role">Software developer · Project manager</p>
+        <nav class="section-nav" aria-label="Portfolio sections">
+          <a href="#sobre" aria-current="location"><span>01</span> About <i aria-hidden="true"></i></a>
+          <a href="#experiencia"><span>02</span> Experience <i aria-hidden="true"></i></a>
+          <a href="#projetos"><span>03</span> Projects <i aria-hidden="true"></i></a>
+        </nav>
       </div>
-      <a class="profile-link" onclick="history.back()"><img class="profile-avatar" src="./src/img/profile.png" alt=""></a>
-      <h1>Carlos Pessin</h1>
-      <p class="description">Software developer, app builder, and music producer.</p>
-    </section>
-    <section id="links">
-      
-      <div class="icon">
-        <div class="tooltip">Linkedin</div>
-        <a id="linkedin" href="https://www.linkedin.com/in/carlospessin/">
-          <span><i class="fab fa-linkedin"></i></span>
-        </a>
+    </header>
+    <main id="conteudo">
+      <section id="sobre" class="about section" aria-labelledby="sobre-titulo">
+        <div class="section-label"><span>01 / ABOUT ME</span><span aria-hidden="true">↘</span></div>
+        <h2 id="sobre-titulo">Technology with purpose.<br><em>Creativity in practice.</em></h2>
+        <p>I'm Carlos, a software developer and project manager based in Maringá, Brazil. I enjoy turning real-world problems into <strong>apps and digital experiences that are easy to use</strong>.</p>
+        <p>My work connects mobile apps to the backend with <strong>Flutter, Dart, PHP, and Laravel</strong>. I also work on web interfaces, integrations, and improvements to products people already use.</p>
+        <p>I also work in <strong>project management</strong>, bringing planning, organization, and development together to turn ideas into deliverables.</p>
+        <p>At UNICAMPO, I help develop RDV, an expense and travel management app.</p>
+        <div class="toolbox"><span class="eyebrow">MY EVERYDAY TOOLKIT</span><ul class="tags"><li>Flutter</li><li>Dart</li><li>Laravel</li><li>PHP</li><li>Vue</li><li>React</li><li>Docker</li><li>Oracle</li></ul></div>
+      </section>
+      <section id="experiencia" class="section" aria-labelledby="experiencia-titulo">
+        <div class="section-label"><h2 id="experiencia-titulo">02 / EXPERIENCE</h2><span aria-hidden="true">↘</span></div>
+        <article class="experience">
+          <div class="timeline"><span>JUN 2023</span><span>PRESENT</span></div>
+          <div><span class="eyebrow accent">UNICAMPO</span><h3>Software Development Analyst</h3><p>Building and improving business applications, connecting the mobile experience with business logic and backend integrations.</p><p>Working on RDV features including mandatory app updates, receipt OCR, notifications, and improvements to expense workflows.</p><ul class="tags"><li>Flutter</li><li>Laravel</li><li>Oracle / PL-SQL</li><li>Firebase</li></ul></div>
+        </article>
+        <a class="text-link" href="https://www.linkedin.com/in/carlospessin/" target="_blank" rel="noopener noreferrer">My experience on LinkedIn <span aria-hidden="true">↗</span></a>
+      </section>
+      <section id="projetos" class="section" aria-labelledby="projetos-titulo">
+        <div class="section-label"><h2 id="projetos-titulo">03 / SELECTED PROJECTS</h2><span class="project-count">06 PROJECTS</span></div>
+        <article class="project project-row">
+          <a class="thumbnail" href="https://play.google.com/store/apps/details?id=br.coop.unicampo.rdv&hl=pt_BR" target="_blank" rel="noopener noreferrer" aria-label="View RDV Unicampo on Google Play"><img src="./src/img/portfolio/rdv-unicampo/1.webp" alt="RDV Unicampo app home screen" width="240" height="160" loading="lazy"></a>
+          <div><span class="eyebrow">MOBILE / BUSINESS</span><h3><a href="https://play.google.com/store/apps/details?id=br.coop.unicampo.rdv&hl=pt_BR" target="_blank" rel="noopener noreferrer">RDV Unicampo <span aria-hidden="true">↗</span></a></h3>
+          <p>Business expenses and travel in one place. An app that supports cooperative members in their everyday work.</p>
+          <div class="project-bottom"><ul class="tags"><li>Flutter</li><li>Laravel</li><li>Mobile</li></ul><a class="small-link" href="https://apps.apple.com/br/app/rdv-unicampo/id1558177084" target="_blank" rel="noopener noreferrer">App Store ↗</a></div></div>
+        </article>
+        <article class="project project-row"><a class="thumbnail" href="https://voxin-nine.vercel.app/" target="_blank" rel="noopener noreferrer" aria-label="Open Voxin"><img src="./src/img/portfolio/voxin/1.png" alt="Voxin interview simulator interface" width="240" height="160" loading="lazy"></a><div><span class="eyebrow">WEB / ARTIFICIAL INTELLIGENCE</span><h3><a href="https://voxin-nine.vercel.app/" target="_blank" rel="noopener noreferrer">Voxin <span aria-hidden="true">↗</span></a></h3><p>A place to practice voice interviews with AI: questions, answers, and feedback at the end.</p><ul class="tags"><li>AI</li><li>Voice</li><li>Web</li></ul></div></article>
+        <article class="project project-row"><a class="thumbnail" href="https://github.com/carlospessin/codex-usage-widget" target="_blank" rel="noopener noreferrer" aria-label="View Codex Usage Widget on GitHub"><img src="./src/img/portfolio/codex-usage-widget/1.png" alt="Desktop widget for tracking Codex usage" width="240" height="160" loading="lazy"></a><div><span class="eyebrow">DESKTOP / OPEN SOURCE</span><h3><a href="https://github.com/carlospessin/codex-usage-widget" target="_blank" rel="noopener noreferrer">Codex Usage Widget <span aria-hidden="true">↗</span></a></h3><p>A compact widget to track Codex usage without interrupting your workflow.</p><ul class="tags"><li>Desktop</li><li>Productivity</li></ul></div></article>
+        <article class="project project-row"><a class="thumbnail" href="https://play.google.com/store/apps/details?id=br.com.ingadigital.parana&hl=pt_BR" target="_blank" rel="noopener noreferrer" aria-label="View Paraná Esporte on Google Play"><img src="./src/img/portfolio/parana-esporte/1.webp" alt="Paraná Esporte app home screen" width="240" height="160" loading="lazy"></a><div><span class="eyebrow">MOBILE / SPORTS</span><h3><a href="https://play.google.com/store/apps/details?id=br.com.ingadigital.parana&hl=pt_BR" target="_blank" rel="noopener noreferrer">Paraná Esporte <span aria-hidden="true">↗</span></a></h3><p>Sports information, events, and services from Paraná at your fingertips.</p><ul class="tags"><li>App</li><li>Android / iOS</li></ul></div></article>
+        <article class="project project-row"><a class="thumbnail" href="https://play.google.com/store/apps/details?id=com.sportappcbde.sportappcbde" target="_blank" rel="noopener noreferrer" aria-label="View CBDE Brasil on Google Play"><img src="./src/img/portfolio/cbde-brasil/1.webp" alt="CBDE Brasil school sports app screen" width="240" height="160" loading="lazy"></a><div><span class="eyebrow">MOBILE / SCHOOL SPORTS</span><h3><a href="https://play.google.com/store/apps/details?id=com.sportappcbde.sportappcbde" target="_blank" rel="noopener noreferrer">CBDE Brasil <span aria-hidden="true">↗</span></a></h3><p>Competitions, news, and information to follow school sports in Brazil.</p><ul class="tags"><li>App</li><li>Android</li></ul></div></article>
+        <article class="project project-row"><a class="thumbnail" href="https://play.google.com/store/apps/details?id=com.santamariana.portal_compras&hl=pt_BR" target="_blank" rel="noopener noreferrer" aria-label="View Portal de Compras Santa Mariana on Google Play"><img src="./src/img/portfolio/compras-santa-mariana/1.webp" alt="Santa Mariana procurement portal screen" width="240" height="160" loading="lazy"></a><div><span class="eyebrow">MOBILE / PUBLIC SERVICES</span><h3><a href="https://play.google.com/store/apps/details?id=com.santamariana.portal_compras&hl=pt_BR" target="_blank" rel="noopener noreferrer">Portal de Compras <span aria-hidden="true">↗</span></a></h3><p>Browse and track public procurement processes in Santa Mariana.</p><ul class="tags"><li>App</li><li>Public services</li></ul></div></article>
+        <a class="text-link" href="./projetos.html">Explore all projects <span aria-hidden="true">↗</span></a>
+      </section>
+      <section id="musica" class="section" aria-labelledby="musica-titulo" hidden>
+        <div class="section-label"><h2 id="musica-titulo">04 / BEYOND CODE</h2><span aria-hidden="true">♫</span></div>
+        <h2 class="music-title">Creativity also<br>has <em>volume.</em></h2>
+        <p>Music production, songwriting, and instruments. Music is another way to create something that brings people together.</p>
+        <div class="music-projects"><a href="https://open.spotify.com/intl-pt/album/0BxcQW4w0C4nYnmnROOJmk" target="_blank" rel="noopener noreferrer"><img src="./src/img/music/virginia/capa.webp" alt="Virginia music project cover art" width="80" height="80" loading="lazy"><div><span class="eyebrow">BAND / MUSIC PRODUCTION</span><h3>Virginia <span aria-hidden="true">↗</span></h3></div></a><a href="https://open.spotify.com/intl-pt/artist/5vw6w0d5NCTTImFIBrXwBr" target="_blank" rel="noopener noreferrer"><img src="./src/img/music/carlera/capa.jpg" alt="Carlera solo project cover art" width="80" height="80" loading="lazy"><div><span class="eyebrow">SOLO PROJECT</span><h3>Carlera <span aria-hidden="true">↗</span></h3></div></a></div>
+        <a class="text-link" href="./musica.html">Explore my music <span aria-hidden="true">↗</span></a>
+      </section>
+
+    </main>
+    <footer class="site-footer">
+      <div class="identity-bottom">
+        <div class="profile-chip">
+          <img src="https://github.com/carlospessin.png?size=160" onerror="this.onerror=null;this.src='./src/img/profile.png';" alt="Carlos Pessin" width="48" height="48">
+          <div><span>Let's talk?</span>
+        <div class="socials">
+          <a href="https://github.com/carlospessin" target="_blank" rel="noopener noreferrer"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 2a10 10 0 0 0-3.16 19.49c.5.09.68-.22.68-.48v-1.86c-2.78.6-3.37-1.18-3.37-1.18-.45-1.16-1.11-1.47-1.11-1.47-.91-.62.07-.61.07-.61 1 .07 1.53 1.03 1.53 1.03.89 1.52 2.34 1.08 2.91.83.09-.65.35-1.08.64-1.33-2.22-.25-4.55-1.11-4.55-4.94 0-1.09.39-1.98 1.03-2.68-.1-.26-.45-1.27.1-2.65 0 0 .84-.27 2.75 1.03A9.6 9.6 0 0 1 12 6.84c.85 0 1.71.11 2.51.34 1.91-1.3 2.75-1.03 2.75-1.03.55 1.38.2 2.39.1 2.65.64.7 1.03 1.59 1.03 2.68 0 3.84-2.34 4.68-4.57 4.93.36.31.68.92.68 1.85v2.75c0 .27.18.58.69.48A10 10 0 0 0 12 2Z"/></svg>GitHub <span aria-hidden="true">↗</span></a>
+          <a href="https://www.linkedin.com/in/carlospessin/" target="_blank" rel="noopener noreferrer"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5.4 3a2.1 2.1 0 1 0 0 4.2 2.1 2.1 0 0 0 0-4.2ZM3.6 9h3.6v12H3.6V9Zm5.8 0h3.4v1.6h.1c.5-.9 1.6-1.9 3.4-1.9 3.7 0 4.4 2.4 4.4 5.5V21h-3.6v-6c0-1.4 0-3.2-2-3.2s-2.2 1.5-2.2 3.1V21H9.4V9Z"/></svg>LinkedIn <span aria-hidden="true">↗</span></a>
+        </div>
+          </div>
+        </div>
       </div>
-
-      <div class="icon">
-        <div class="tooltip">GitHub</div>
-        <a id="github" href="https://github.com/carlospessin">
-          <span><i class="fab fa-github-square"></i></span>
-        </a>
-      </div>
-
-      <div class="icon">
-        <div class="tooltip">Portfolio</div>
-        <a id="portfolio" href="./src/pages/portfolio.html">
-          <span><i class="fas fa-list-alt"></i></span>
-        </a>
-      </div>
-
-      <div class="icon">
-        <div class="tooltip">Music</div>
-        <a id="music" href="./src/pages/music.html">
-          <span><i class="fas fa-music"></i></span>
-        </a>
-      </div>
-
-    </section>
-
-    <footer>
-      Built with
-      <svg viewBox="0 0 32 29.6" class="heart">
-        <path
-          d="M23.6 0c-3.4 0-6.3 2.7-7.6 5.6C14.7 2.7 11.8 0 8.4 0 3.8 0 0 3.8 0 8.4c0 9.4 9.5 11.9 16 21.2 6.1-9.3 16-12.1 16-21.2C32 3.8 28.2 0 23.6 0z">
-        </path>
-      </svg>
-      by <span>Pessin</span>
+      <span>Inspired by Brittany Chiang</span>
     </footer>
   </div>
 </body>
-
 </html>
