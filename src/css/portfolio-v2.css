@@ -1,5 +1,12 @@
 @charset "UTF-8";
 
+.about .section-label h2 {
+  margin: 0;
+  font-size: 10px;
+  line-height: inherit;
+  letter-spacing: 1.6px;
+}
+
 .language-switch {
   position: fixed;
   top: 20px;
